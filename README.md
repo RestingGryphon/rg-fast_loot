@@ -8,4 +8,4 @@ Minimal, single-responsibility addon for WoW Classic Forever (12.x Midnight) tha
 
 ## License
 
-MIT — Copyright (c) 2026 GreenBrickSoftware
+MIT — Copyright (c) 2026 Resting Gryphon
